@@ -1,0 +1,9 @@
+caught	P1 top two widened to the top three (moderate counted)	123 checks, 57 failed
+caught	P2 blanks kept in the base under the default	123 checks, 90 failed
+caught	P3 partial responses kept	123 checks, 107 failed
+caught	P4 the 'currently' column used for the two-year share	123 checks, 77 failed
+caught	P5 groups by entity type taken from the region column	141 checks, 30 failed
+caught	P6 weights ignored when the weight switch is on	123 checks, 3 failed
+caught	P7 duplicate firm rows passed without a stop	123 checks, 1 failed
+caught	P8 overall share as the plain mean of the entity-type shares	123 checks, 13 failed
+8 of 8 planted errors caught

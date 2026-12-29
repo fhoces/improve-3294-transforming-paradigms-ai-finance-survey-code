@@ -1,0 +1,52 @@
+{
+ "answered_now": 140,
+ "answered_two_years": 144,
+ "by_entity_type": {
+  "FinTech": 51.94805194805195,
+  "Incumbent": 65.67164179104478
+ },
+ "by_entity_type_now": {
+  "FinTech": 27.848101265822784,
+  "Incumbent": 45.90163934426229
+ },
+ "by_region": {
+  "Asia Pacific": 53.7037037037037,
+  "Europe": 64.0,
+  "Latin America": 100.0,
+  "Middle East and Africa": 20.0,
+  "North America": 66.66666666666667
+ },
+ "by_sector": {
+  "Capital Markets": 66.66666666666667,
+  "Deposits and Lending": 43.10344827586207,
+  "Insurance": 66.66666666666667,
+  "Investment Management": 68.18181818181819,
+  "Market Infrastructure and Professional Services": 75.0,
+  "Payments": 56.25
+ },
+ "completed": 151,
+ "dist_now": {
+  "1": 14.285714285714286,
+  "2": 21.428571428571427,
+  "3": 30.0,
+  "4": 18.571428571428573,
+  "5": 14.285714285714286,
+  "6": 1.4285714285714286
+ },
+ "dist_two_years": {
+  "1": 33.333333333333336,
+  "2": 25.0,
+  "3": 21.52777777777778,
+  "4": 14.583333333333334,
+  "5": 4.166666666666667,
+  "6": 1.3888888888888888
+ },
+ "firms": 151,
+ "main": 58.333333333333336,
+ "main_all_complete": 55.629139072847686,
+ "main_weighted": 59.15174473534564,
+ "now": 35.714285714285715,
+ "rows_in_file": 165,
+ "seed": 1,
+ "variant": "base"
+}

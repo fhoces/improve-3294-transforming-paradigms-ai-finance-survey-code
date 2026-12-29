@@ -1,0 +1,13 @@
+item	base_n	code	answer	share_pct	share_rounded
+now	140	1	Very high	14.2857	14
+now	140	2	High	21.4286	21
+now	140	3	Moderate	30.0000	30
+now	140	4	Low	18.5714	19
+now	140	5	Very low	14.2857	14
+now	140	6	None	1.4286	1
+two_years	144	1	Very high	33.3333	33
+two_years	144	2	High	25.0000	25
+two_years	144	3	Moderate	21.5278	22
+two_years	144	4	Low	14.5833	15
+two_years	144	5	Very low	4.1667	4
+two_years	144	6	None	1.3889	1

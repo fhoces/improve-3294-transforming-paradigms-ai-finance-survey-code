@@ -1,0 +1,8 @@
+rows_in_file: 165
+completed: 151
+firms: 151
+answered_two_years: 144
+answered_now: 140
+share high or very high now (pct): 35.7143
+MAIN share high or very high in two years (pct): 58.3333
+MAIN rounded to a whole percent: 58

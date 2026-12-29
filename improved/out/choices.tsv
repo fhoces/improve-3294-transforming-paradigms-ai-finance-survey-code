@@ -1,0 +1,10 @@
+switch	default	alternatives	place in the report	why the default
+C1_col_now, C1_col_two_years	Q_AI_IMPORTANCE_NOW, Q_AI_IMPORTANCE_2Y	the export's real column names	Figure 3.1, page 40 (two bars, "Currently" and "In two years (expected)")	the wording of the question is not printed; the two items are taken as two columns named in settings
+C2_scale, C2_top_codes	codes 1 to 6 = very high, high, moderate, low, very low, none; top codes 1 and 2	the export's real codes	legend of Figure 3.1, page 40; page 22 uses the same words	"high or very high" are the top two of the six points shown
+C3_complete_codes	status 1 = complete	the export's codes	page 21: "151 completed responses"	only completed responses make the sample
+C4_duplicates	stop_if_duplicates	keep_first, keep_last (row order)	page 21 (151 completed responses from institutions), page 5 (151 firms); page 21 also says several people in one firm could contribute	the authors' file should have one row per firm; a repeat is flagged, not settled in silence
+C5_base	answered (blanks left out)	all_complete (blanks counted as not high)	page 21: nine of 55 questions compulsory; Figure 3.1 shows no "no answer" bar and its six shares sum to 100	the printed shares read as shares of firms that answered
+C6_dont_know_codes, C6_dont_know	no such code; drop	count_as_not_high	no figure shows a "don't know" answer	same reason as C5
+C7_weights	none	column	no weight is mentioned anywhere in the report	the shares read as plain shares of firms
+C8_sectors_shown	the four sectors of Figure 3.3	any list	Figure 3.3, page 42 ("key Financial Services sectors"); Insurance and Capital Markets, 4 percent of firms each (page 21), are not shown	the figure shows four sectors; all six are computed and the two others are marked
+C9_main_share	pooled (top two codes over the base)	sum_of_rounded (for diagnostics only)	Figure 3.1, page 40 (36 plus 41)	the summary's 77 is one share of firms; the sum of two rounded shares can differ by one point

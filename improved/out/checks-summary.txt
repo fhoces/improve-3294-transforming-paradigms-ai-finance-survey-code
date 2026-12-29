@@ -1,0 +1,6 @@
+Checks of the build (29 December 2026). Our code, never run on the authors' data.
+1. test/test_all.py on made-up exports (three seeds of the base file, one with repeated firms, one with a 'don't know' code): 123 checks, 123 passed (out/checks.txt, each with our number and the generator's true number).
+2. test/plant_errors.py: 8 of 8 planted errors caught (out/planted.txt).
+3. Clean copy in a new temporary folder: the 123 checks and the outputs of the made-up run (seed 1) identical, byte for byte.
+4. Diagnostic, not a check: base sizes from 100 to 151 allowed by the six rounded shares of each bar of Figure 3.1 (out/diagnostic-base.txt). Almost every size from 114 to 151 fits, so the printed shares do not reveal how many firms answered.
+No comparison with the report's printed numbers was possible: the answers are not public.

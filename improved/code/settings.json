@@ -1,0 +1,38 @@
+{
+  "_note": "Every open choice of the build, with its place in the report (Transforming Paradigms: A Global AI in Financial Services Survey, January 2020). The report prints no question wording, no codes and no weights: the values below are our choices, not the authors'. Column names and labels are those of an export as we assume it; a holder of the answers sets them to the real ones.",
+  "export_csv": "survey_export.csv",
+  "columns": {
+    "response_id": "RESPONSE_ID",
+    "firm_id": "FIRM_ID",
+    "status": "STATUS",
+    "entity_type": "ENTITY_TYPE",
+    "sector": "MAIN_SECTOR",
+    "region": "HQ_REGION",
+    "country": "HQ_COUNTRY",
+    "weight": "WEIGHT"
+  },
+  "C1_col_now": "Q_AI_IMPORTANCE_NOW",
+  "C1_col_two_years": "Q_AI_IMPORTANCE_2Y",
+  "C2_scale": {
+    "1": "Very high",
+    "2": "High",
+    "3": "Moderate",
+    "4": "Low",
+    "5": "Very low",
+    "6": "None"
+  },
+  "C2_top_codes": [1, 2],
+  "C3_complete_codes": [1],
+  "C4_duplicates": "stop_if_duplicates",
+  "C5_base": "answered",
+  "C6_dont_know_codes": [],
+  "C6_dont_know": "drop",
+  "C7_weights": "none",
+  "C8_sectors_shown": [
+    "Investment Management",
+    "Market Infrastructure and Professional Services",
+    "Payments",
+    "Deposits and Lending"
+  ],
+  "C9_main_share": "pooled"
+}

@@ -1,0 +1,124 @@
+passed	seed 1: count rows_in_file	ours=165.0	true=165
+passed	seed 1: count completed	ours=151.0	true=151
+passed	seed 1: count firms	ours=151.0	true=151
+passed	seed 1: count answered_two_years	ours=144.0	true=144
+passed	seed 1: count answered_now	ours=140.0	true=140
+passed	seed 1: MAIN share in two years	ours=58.3333	true=58.333333333333336
+passed	seed 1: share now	ours=35.7143	true=35.714285714285715
+passed	seed 1: dist_now code 1	ours=14.2857	true=14.285714285714286
+passed	seed 1: dist_now code 2	ours=21.4286	true=21.428571428571427
+passed	seed 1: dist_now code 3	ours=30.0	true=30.0
+passed	seed 1: dist_now code 4	ours=18.5714	true=18.571428571428573
+passed	seed 1: dist_now code 5	ours=14.2857	true=14.285714285714286
+passed	seed 1: dist_now code 6	ours=1.4286	true=1.4285714285714286
+passed	seed 1: dist_two_years code 1	ours=33.3333	true=33.333333333333336
+passed	seed 1: dist_two_years code 2	ours=25.0	true=25.0
+passed	seed 1: dist_two_years code 3	ours=21.5278	true=21.52777777777778
+passed	seed 1: dist_two_years code 4	ours=14.5833	true=14.583333333333334
+passed	seed 1: dist_two_years code 5	ours=4.1667	true=4.166666666666667
+passed	seed 1: dist_two_years code 6	ours=1.3889	true=1.3888888888888888
+passed	seed 1: by entity_type FinTech, two years	ours=51.9481	true=51.94805194805195
+passed	seed 1: by entity_type Incumbent, two years	ours=65.6716	true=65.67164179104478
+passed	seed 1: by sector Capital Markets, two years	ours=66.6667	true=66.66666666666667
+passed	seed 1: by sector Deposits and Lending, two years	ours=43.1034	true=43.10344827586207
+passed	seed 1: by sector Insurance, two years	ours=66.6667	true=66.66666666666667
+passed	seed 1: by sector Investment Management, two years	ours=68.1818	true=68.18181818181819
+passed	seed 1: by sector Market Infrastructure and Professional Services, two years	ours=75.0	true=75.0
+passed	seed 1: by sector Payments, two years	ours=56.25	true=56.25
+passed	seed 1: by region Asia Pacific, two years	ours=53.7037	true=53.7037037037037
+passed	seed 1: by region Europe, two years	ours=64.0	true=64.0
+passed	seed 1: by region Latin America, two years	ours=100.0	true=100.0
+passed	seed 1: by region Middle East and Africa, two years	ours=20.0	true=20.0
+passed	seed 1: by region North America, two years	ours=66.6667	true=66.66666666666667
+passed	seed 1: by entity_type FinTech, now	ours=27.8481	true=27.848101265822784
+passed	seed 1: by entity_type Incumbent, now	ours=45.9016	true=45.90163934426229
+passed	seed 1: C5 all_complete base	ours=55.6291	true=55.629139072847686
+passed	seed 1: C7 weights column	ours=59.1517	true=59.15174473534564
+passed	seed 1: C9 sum_of_rounded	ours=58.0	true=58.0
+passed	seed 1: missing question column stops	ours=stop	true=stop
+passed	seed 2: count rows_in_file	ours=165.0	true=165
+passed	seed 2: count completed	ours=151.0	true=151
+passed	seed 2: count firms	ours=151.0	true=151
+passed	seed 2: count answered_two_years	ours=145.0	true=145
+passed	seed 2: count answered_now	ours=146.0	true=146
+passed	seed 2: MAIN share in two years	ours=55.8621	true=55.86206896551724
+passed	seed 2: share now	ours=31.5068	true=31.506849315068493
+passed	seed 2: dist_now code 1	ours=8.2192	true=8.219178082191782
+passed	seed 2: dist_now code 2	ours=23.2877	true=23.28767123287671
+passed	seed 2: dist_now code 3	ours=31.5068	true=31.506849315068493
+passed	seed 2: dist_now code 4	ours=16.4384	true=16.438356164383563
+passed	seed 2: dist_now code 5	ours=17.1233	true=17.123287671232877
+passed	seed 2: dist_now code 6	ours=3.4247	true=3.4246575342465753
+passed	seed 2: dist_two_years code 1	ours=30.3448	true=30.344827586206897
+passed	seed 2: dist_two_years code 2	ours=25.5172	true=25.517241379310345
+passed	seed 2: dist_two_years code 3	ours=21.3793	true=21.379310344827587
+passed	seed 2: dist_two_years code 4	ours=14.4828	true=14.482758620689655
+passed	seed 2: dist_two_years code 5	ours=7.5862	true=7.586206896551724
+passed	seed 2: dist_two_years code 6	ours=0.6897	true=0.6896551724137931
+passed	seed 2: by entity_type FinTech, two years	ours=49.3671	true=49.36708860759494
+passed	seed 2: by entity_type Incumbent, two years	ours=63.6364	true=63.63636363636363
+passed	seed 2: by sector Capital Markets, two years	ours=40.0	true=40.0
+passed	seed 2: by sector Deposits and Lending, two years	ours=41.6667	true=41.666666666666664
+passed	seed 2: by sector Insurance, two years	ours=66.6667	true=66.66666666666667
+passed	seed 2: by sector Investment Management, two years	ours=56.5217	true=56.52173913043478
+passed	seed 2: by sector Market Infrastructure and Professional Services, two years	ours=70.5882	true=70.58823529411765
+passed	seed 2: by sector Payments, two years	ours=76.4706	true=76.47058823529412
+passed	seed 2: by region Asia Pacific, two years	ours=56.0	true=56.0
+passed	seed 2: by region Europe, two years	ours=57.6923	true=57.69230769230769
+passed	seed 2: by region Latin America, two years	ours=66.6667	true=66.66666666666667
+passed	seed 2: by region Middle East and Africa, two years	ours=45.4545	true=45.45454545454545
+passed	seed 2: by region North America, two years	ours=55.1724	true=55.172413793103445
+passed	seed 2: by entity_type FinTech, now	ours=30.4878	true=30.48780487804878
+passed	seed 2: by entity_type Incumbent, now	ours=32.8125	true=32.8125
+passed	seed 2: C5 all_complete base	ours=53.6424	true=53.64238410596027
+passed	seed 2: C7 weights column	ours=55.307	true=55.30701669536285
+passed	seed 2: C9 sum_of_rounded	ours=56.0	true=56.0
+passed	seed 2: missing question column stops	ours=stop	true=stop
+passed	seed 3: count rows_in_file	ours=165.0	true=165
+passed	seed 3: count completed	ours=151.0	true=151
+passed	seed 3: count firms	ours=151.0	true=151
+passed	seed 3: count answered_two_years	ours=136.0	true=136
+passed	seed 3: count answered_now	ours=143.0	true=143
+passed	seed 3: MAIN share in two years	ours=52.9412	true=52.94117647058823
+passed	seed 3: share now	ours=26.5734	true=26.573426573426573
+passed	seed 3: dist_now code 1	ours=9.0909	true=9.090909090909092
+passed	seed 3: dist_now code 2	ours=17.4825	true=17.482517482517483
+passed	seed 3: dist_now code 3	ours=27.972	true=27.972027972027973
+passed	seed 3: dist_now code 4	ours=27.2727	true=27.272727272727273
+passed	seed 3: dist_now code 5	ours=14.6853	true=14.685314685314685
+passed	seed 3: dist_now code 6	ours=3.4965	true=3.4965034965034967
+passed	seed 3: dist_two_years code 1	ours=25.0	true=25.0
+passed	seed 3: dist_two_years code 2	ours=27.9412	true=27.941176470588236
+passed	seed 3: dist_two_years code 3	ours=22.7941	true=22.794117647058822
+passed	seed 3: dist_two_years code 4	ours=16.1765	true=16.176470588235293
+passed	seed 3: dist_two_years code 5	ours=7.3529	true=7.352941176470588
+passed	seed 3: dist_two_years code 6	ours=0.7353	true=0.7352941176470589
+passed	seed 3: by entity_type FinTech, two years	ours=65.7534	true=65.75342465753425
+passed	seed 3: by entity_type Incumbent, two years	ours=38.0952	true=38.095238095238095
+passed	seed 3: by sector Capital Markets, two years	ours=33.3333	true=33.333333333333336
+passed	seed 3: by sector Deposits and Lending, two years	ours=40.3846	true=40.38461538461539
+passed	seed 3: by sector Insurance, two years	ours=33.3333	true=33.333333333333336
+passed	seed 3: by sector Investment Management, two years	ours=52.381	true=52.38095238095238
+passed	seed 3: by sector Market Infrastructure and Professional Services, two years	ours=70.2703	true=70.27027027027027
+passed	seed 3: by sector Payments, two years	ours=64.7059	true=64.70588235294117
+passed	seed 3: by region Asia Pacific, two years	ours=54.0	true=54.0
+passed	seed 3: by region Europe, two years	ours=48.0	true=48.0
+passed	seed 3: by region Latin America, two years	ours=0.0	true=0.0
+passed	seed 3: by region Middle East and Africa, two years	ours=72.7273	true=72.72727272727273
+passed	seed 3: by region North America, two years	ours=56.5217	true=56.52173913043478
+passed	seed 3: by entity_type FinTech, now	ours=40.7895	true=40.78947368421053
+passed	seed 3: by entity_type Incumbent, now	ours=10.4478	true=10.447761194029852
+passed	seed 3: C5 all_complete base	ours=47.6821	true=47.682119205298015
+passed	seed 3: C7 weights column	ours=50.9442	true=50.944248846690535
+passed	seed 3: C9 sum_of_rounded	ours=53.0	true=53.0
+passed	seed 3: missing question column stops	ours=stop	true=stop
+passed	dups: default stops on repeated firm ids	ours=stop	true=stop
+passed	dups: C4 keep_first	ours=60.0	true=60.0
+passed	dups: C4 keep_first firms	ours=151.0	true=151
+passed	dups: C4 keep_last	ours=58.8652	true=58.86524822695036
+passed	dups: C4 keep_last firms	ours=151.0	true=151
+passed	dk: code 9 off the scale stops by default	ours=stop	true=stop
+passed	dk: C6 drop	ours=72.9508	true=72.95081967213115
+passed	dk: C6 drop, answered count	ours=122.0	true=122
+passed	dk: C6 count_as_not_high	ours=64.0288	true=64.02877697841727
+123 checks, 0 failed

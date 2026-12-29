@@ -1,0 +1,17 @@
+key	printed_pct	place
+main_two_years_high	77	Figure 3.1, page 40; Executive Summary, page 11
+all_now_high	46	Figure 3.1, page 40 (15 plus 31; text: less than half)
+entity_type:FinTech:two_years	75	Figure 3.2, page 41 (42 plus 33)
+entity_type:Incumbent:two_years	78	Figure 3.2, page 41 (28 plus 50)
+entity_type:FinTech:now	54	Figure 3.2 and text, page 41
+entity_type:Incumbent:now	37	Figure 3.2 and text, page 41
+sector:Investment Management:two_years	82	Figure 3.3 and text, page 42
+sector:Market Infrastructure and Professional Services:two_years	77	Figure 3.3, page 42 (51 plus 26)
+sector:Payments:two_years	72	Figure 3.3 and text, page 42
+sector:Deposits and Lending:two_years	74	Figure 3.3 and text, page 42
+sector:Investment Management:now	34	Figure 3.3, page 42 (17 plus 17)
+sector:Market Infrastructure and Professional Services:now	62	Figure 3.3 and text, page 42
+sector:Payments:now	23	Figure 3.3 and text, page 42
+sector:Deposits and Lending:now	43	Figure 3.3 and text, pages 42 and 43
+dist_two_years	36,41,18,3,1,1	Figure 3.1, page 40 (very high, high, moderate, then low, very low, none in an order the chart leaves unclear)
+dist_now	15,31,32,14,7,1	Figure 3.1, page 40
