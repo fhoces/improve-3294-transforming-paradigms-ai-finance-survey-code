@@ -5,8 +5,8 @@
 | Study | Transforming Paradigms: A Global AI in Financial Services Survey |
 | Authors | Ryll, Barton, Zhang, McWaters, Schizas, Hao, Bear, Preziuso, Sege, Wardrop, Rau, Debata, Rowan, Adams, Gray and Yerolemou (Cambridge Centre for Alternative Finance and World Economic Forum), 2020 |
 | Version used | Final report, January 2020 (128 pages), https://www.jbs.cam.ac.uk/wp-content/uploads/2020/08/2020-ccaf-ai-in-financial-services-survey.pdf, linked from https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/transforming-paradigms/ |
-| Census score before | 3 of 7: method described in detail: how the survey was made and how the main share is counted; no answers, result files or code published |
-| Census score after | 4 of 7: code of ours, written from the report, runs from a survey export to the main share and its printed breakdowns; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail: how the survey was made and how the main share is counted; no answers, result files or code published |
+| Census score after | 3 of 6: code of ours, written from the report, runs from a survey export to the main share and its printed breakdowns; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.96 dollars at API list prices: 2.20 for the searches, the code and its checks and 1.76 for the second check and this repository |
